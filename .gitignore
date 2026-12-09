@@ -1,0 +1,7 @@
+node_modules/
+build/
+.docusaurus/
+# generated from content/ on every build
+docs/
+src/data/
+.DS_Store
