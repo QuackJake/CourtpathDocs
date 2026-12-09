@@ -1,0 +1,22 @@
+{
+  "name": "courtpath-docs",
+  "private": true,
+  "scripts": {
+    "docs": "node scripts/build-docs.mjs",
+    "start": "node scripts/build-docs.mjs --watch -- docusaurus start",
+    "build": "node scripts/build-docs.mjs && docusaurus build",
+    "serve": "docusaurus serve",
+    "test": "node --test scripts/split.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@docusaurus/core": "^3.10.2",
+    "@docusaurus/preset-classic": "^3.10.2",
+    "@easyops-cn/docusaurus-search-local": "^0.55.3",
+    "github-slugger": "^2.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

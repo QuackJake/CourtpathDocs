@@ -1,0 +1,34 @@
+/* Colors: change these to restyle the whole site. */
+:root {
+  --ifm-color-primary: #1f3a66;
+  --ifm-color-primary-dark: #1c345c;
+  --ifm-color-primary-darker: #1a3157;
+  --ifm-color-primary-darkest: #162847;
+  --ifm-color-primary-light: #224070;
+  --ifm-color-primary-lighter: #244375;
+  --ifm-color-primary-lightest: #2a4e89;
+  --accent: #c9a227;
+}
+[data-theme='dark'] {
+  --ifm-color-primary: #9db9e8;
+  --ifm-color-primary-dark: #85a7e2;
+  --ifm-color-primary-darker: #799edf;
+  --ifm-color-primary-darkest: #5483d7;
+  --ifm-color-primary-light: #b5cbee;
+  --ifm-color-primary-lighter: #c1d4f1;
+  --ifm-color-primary-lightest: #e5edfa;
+}
+.navbar { border-bottom: 3px solid var(--accent); }
+.homeHero { text-align: center; padding: 3rem 1rem 2.5rem; background: var(--ifm-color-emphasis-100); }
+.homeSearch { display: flex; justify-content: center; }
+.homeSearch .navbar__search { position: relative; width: min(560px, 100%); margin: 0; }
+.homeSearch .navbar__search > span { display: block !important; width: 100%; }
+.homeSearch .navbar__search-input { width: 100% !important; height: 3rem; padding: 0 2.5rem; font-size: 1.05rem; border-radius: 1.5rem; }
+.homeSearch [class*='searchHintContainer'] { display: none; }
+.homeSearch [class*='dropdownMenu'] { left: 0 !important; right: auto !important; text-align: left; width: 100%; }
+html:has(.homeHero) .navbar .navbar__search { display: none; }
+.homeGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2.5rem; padding-top: 2.5rem; padding-bottom: 3rem; align-content: start; }
+.homeGrid h2 { font-size: 1.25rem; border-bottom: 2px solid var(--accent); padding-bottom: .4rem; }
+.homeGrid ul { list-style: none; padding: 0; }
+.homeGrid li { padding: .3rem 0; }
+.homeMore { font-size: .9rem; font-weight: 600; }
