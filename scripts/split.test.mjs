@@ -38,3 +38,8 @@ test('uses the file name when there is no Heading 1', () => {
   const {catalog} = split([{name: 'quick-tips.md', text: '## One\n\nText'}]);
   assert.equal(catalog[0].title, 'quick tips');
 });
+
+test('a heading that only holds a picture keeps the picture', () => {
+  const {outputs} = split([{name: 'a.md', text: '# Cat\n## Page\nText\n## ![][image1]\nMore\n\n[image1]: <data:image/png;base64,aGk=>'}]);
+  assert.match(outputs.get('cat/page.md'), /!\[\]\(\.\.\/_img\//);
+});

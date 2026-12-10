@@ -1,7 +1,10 @@
 node_modules/
-build/
-.docusaurus/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
 # generated from content/ on every build
-docs/
-src/data/
+.generated/
+public/_img/
+public/search-index.json
 .DS_Store

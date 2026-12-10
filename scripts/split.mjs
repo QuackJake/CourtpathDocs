@@ -38,7 +38,12 @@ function sections(text) {
     }
     const level = heading[1].length;
     const {title, id} = cleanTitle(heading[2]);
-    if (!title) continue; // Google Docs leaves empty headings behind
+    if (!title) {
+      // Google Docs leaves empty headings behind. One that holds a picture keeps the picture.
+      const picture = heading[2].replace(/\s*\{#[^}]*\}\s*$/, '');
+      if (/!\[[^\]]*\](\(|\[)/.test(picture)) out.at(-1).body.push('', picture, '');
+      continue;
+    }
     if (level <= 2) out.push({level, title, id, body: []});
     else out.at(-1).body.push(`${'#'.repeat(level - 1)} ${heading[2]}`);
   }
